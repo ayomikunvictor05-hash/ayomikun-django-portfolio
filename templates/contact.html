@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Contact Info</title>
+    <style>
+        body { font-family: 'Segoe UI', sans-serif; margin: 0; line-height: 1.6; }
+        nav { background: #2c3e50; padding: 1rem; text-align: center; }
+        nav a { color: white; margin: 0 15px; text-decoration: none; font-weight: bold; }
+        .container { max-width: 800px; margin: 2rem auto; padding: 0 20px; }
+        .social-list { list-style: none; padding: 0; }
+        .social-list li { background: #ecf0f1; margin: 10px 0; padding: 15px; border-radius: 5px; }
+        .social-list a { color: #2980b9; text-decoration: none; font-weight: bold; }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="{% url 'index' %}">Home</a>
+        <a href="{% url 'about' %}">About</a>
+        <a href="{% url 'experience' %}">Experience</a>
+        <a href="{% url 'blog' %}">Blog</a>
+        <a href="{% url 'contact' %}">Contact</a>
+    </nav>
+    <div class="container">
+        <h1>Contact Handlers</h1>
+        <ul class="social-list">
+            <li><strong>GitHub:</strong> <a href="https://github.com/ayomikunvictor05-hash">https://github.com/ayomikunvictor05-hash</a></li>
+            <li><strong>Twitter:</strong> <a href="#"></a></li>
+            <li><strong>LinkedIn:</strong> <a href="#"></a></li>
+        </ul>
+    </div>
+</body>
+</html>
